@@ -1,6 +1,10 @@
 [
   {
-    "repository": "device_google_caimito",
-    "target_path": "device/google/caimito"
+    "repository": "device_google_muzel",
+    "target_path": "device/google/muzel"
+  },
+  {
+    "repository": "vendor_google_frankel",
+    "target_path": "vendor/google/frankel"
   }
 ]
